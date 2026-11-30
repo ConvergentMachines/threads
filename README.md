@@ -12,6 +12,11 @@ _Build the full spectrum of modern applications — backends, frontends, offline
 > 🚀 **Webflo is in active development and evolving daily.** Current status = **alpha**.<br>
 > You’re welcome to experiment, but it’s not yet suited for production apps.
 
+
+> [!IMPORTANT]
+> 🚀 **Webflo is transitioning from "@webqit/webflo" to "@convergentmachines/threads" on github, and to "@cvgt/threads" on npm.**
+
+
 ---
 
 ## Getting Started
