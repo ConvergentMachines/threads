@@ -14,7 +14,7 @@ _Build the full spectrum of modern applications — backends, frontends, offline
 
 
 > [!IMPORTANT]
-> 🚀 **Webflo is transitioning from "@webqit/webflo" to "@convergentmachines/threads" on github, and to "@cvgt/threads" on npm.**
+> 🚀 **Webflo is transitioning from "@webqit/webflo" to "@convergentmachines/threads".**
 
 
 ---
